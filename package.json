@@ -20,10 +20,10 @@
 		"typescript": "^7.0.2"
 	},
 	"devDependencies": {
-		"wrangler": "^4.170.0"
+		"wrangler": "^4.171.0"
 	},
 	"overrides": {
-		"@cloudflare/vite-plugin": "^1.66.0",
+		"@cloudflare/vite-plugin": "^1.72.1",
 		"svgo": "^4.1.0"
 	},
 	"engines": {
