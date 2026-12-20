@@ -12,7 +12,7 @@
 		"publish": true
 	},
 	"dependencies": {
-		"@astrojs/cloudflare": "^14.4.10",
+		"@astrojs/cloudflare": "^15.0.0",
 		"@astrojs/sitemap": "^3.7.8",
 		"@fontsource/open-sauce-sans": "5.3.1",
 		"astro": "^7.5.2",
