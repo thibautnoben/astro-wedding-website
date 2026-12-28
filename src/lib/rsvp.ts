@@ -387,13 +387,18 @@ async function sendEmail(apiKey: string, email: Email, options: SendOptions) {
 
 /** Send the confirmation to the guest and a notification to the couple. Never throws. */
 export async function sendRsvpEmails(
-	apiKey: string | undefined,
+	resendKey: SecretsStoreSecret | undefined,
 	notifyTo: string,
 	values: RsvpValues,
 	updated: boolean,
 	origin: string,
 	token: string,
 ) {
+	// The Resend key is an account-level secret in the Cloudflare Secrets Store, shared with other Workers.
+	const apiKey = await resendKey?.get().catch((error: unknown) => {
+		console.error('RSVP: RESEND_API_KEY is not available from the Secrets Store:', String(error));
+		return undefined;
+	});
 	if (!apiKey) {
 		console.error('RSVP: RESEND_API_KEY is not configured, skipping e-mails');
 		return;
