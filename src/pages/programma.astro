@@ -9,8 +9,8 @@ const schedule = [
 		title: 'Burgerlijk huwelijk',
 		description: `We geven elkaar het jawoord in ${WEDDING_CITY_HALL}.`,
 	},
-	{ time: '14:00', title: 'Ceremonie', description: `De plechtigheid vindt plaats in ${WEDDING_VENUE}.` },
-	{ time: '15:00', title: 'Receptie', description: 'Tijd om te proosten en de eerste felicitaties in ontvangst te nemen.' },
+	{ time: '16:00', title: 'Ceremonie', description: `De plechtigheid vindt plaats in ${WEDDING_VENUE}.` },
+	{ time: '17:00', title: 'Receptie', description: 'Tijd om te proosten en de eerste felicitaties in ontvangst te nemen.' },
 	{ time: '18:30', title: 'Diner', description: 'We schuiven samen aan tafel voor het feestmaal.' },
 	{ time: '21:00', title: 'Feest', description: 'De dansvloer gaat open — tot in de late uurtjes!' },
 ];
@@ -43,7 +43,7 @@ const schedule = [
 <style>
 	.timeline {
 		list-style: none;
-		margin: 2em 0 0;
+		margin: 1em 0 0;
 		padding: 0;
 		display: flex;
 		flex-direction: column;
@@ -51,15 +51,15 @@ const schedule = [
 	}
 	.timeline-item {
 		display: flex;
-		gap: 1.25em;
+		gap: 1em;
 		align-items: baseline;
 	}
 	.timeline-time {
 		flex: none;
-		width: 4.5em;
-		font-weight: 700;
+		width: 3em;
+		font-weight: 400;
 		color: var(--accent);
-		font-size: 1.1em;
+		font-size: 1em;
 	}
 	.timeline-item h3 {
 		margin-bottom: 0.2em;
