@@ -5,7 +5,7 @@
 //      your own e-mail addresses.
 //   2. Copy the application's "Audience (AUD) tag" and your team domain
 //      (e.g. "kirstenthibaut.cloudflareaccess.com").
-//   3. Set them as Worker variables ACCESS_AUD and ACCESS_TEAM_DOMAIN (wrangler.json "vars",
+//   3. Set them as Worker variables ACCESS_AUD and ACCESS_TEAM_DOMAIN (`worker.env` in cloudflare.config.ts,
 //      or .dev.vars locally).
 // Without both variables every admin request is refused, so the page is never public by accident.
 
