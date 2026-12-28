@@ -22,7 +22,7 @@ const weddingYear = datePart({ year: '2-digit' });
 const weddingStart = datePart({ hour: '2-digit', minute: '2-digit', hour12: false });
 // Bottom-left field: a 12-speed cassette, smallest sprocket on the left. The highlighted bar is
 // the current gear; the script below shifts it as the bike in the footer climbs or descends.
-const cassette = [28, 32, 30, 38, 44, 41, 50, 58, 64, 72, 82, 94];
+const cassette = [28, 30, 34, 38, 42, 44, 50, 58, 64, 72, 82, 94];
 ---
 
 <Layout title={`${PARTNER_ONE} & ${PARTNER_TWO}`} description={SITE_DESCRIPTION}>
@@ -60,10 +60,6 @@ const cassette = [28, 32, 30, 38, 44, 41, 50, 58, 64, 72, 82, 94];
 			Na jaren samen zetten we de volgende stap. We nodigen je van harte uit om deze dag samen met
 			ons te vieren.
 		</p>
-		<div class="cta" data-animate data-animate-on="load" data-delay="1.05">
-			<a class="btn btn-solid" href="/rsvp">RSVP</a>
-			<a class="btn" href="/programma">Bekijk het programma</a>
-		</div>
 	</section>
 
 	<section class="countdown" data-animate="scale" data-wedding-date={WEDDING_DATE.toISOString()}>
@@ -277,7 +273,7 @@ const cassette = [28, 32, 30, 38, 44, 41, 50, 58, 64, 72, 82, 94];
 		--bc-gap: #b9b9b9;
 
 		position: relative;
-		width: min(100%, 340px);
+		width: min(100%, 320px);
 		padding: 30px 14px 16px;
 		border-radius: 38px 38px 46px 46px;
 		background: linear-gradient(160deg, #3a3a3d, #1b1b1d 45%, #0e0e0f);
